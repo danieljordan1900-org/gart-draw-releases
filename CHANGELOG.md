@@ -11,6 +11,14 @@ Video: enlace https público (Google Drive, Google Fotos, YouTube…); se abre e
 Para que un video se vea, compártelo con quienes usan la app.
 -->
 
+## 0.1.52 — 2026-11-29
+- **Cuentas**: en Ayuda › **Completar registro** crea tu cuenta con el código que te da el administrador, o inicia sesión si ya la tienes. Lo que publiques en la nube queda a tu nombre en todos tus equipos
+- **Mi cuenta** (Ayuda): cambiar tu nombre o tu contraseña y cerrar sesión. Si olvidas la contraseña, pide un código al administrador
+- Las galerías en la nube funcionan igual que antes; pronto será necesario tener cuenta para usarlas
+- **Apilar Horiz./Vert.** centra la fila o columna en el área de la selección y cuenta las formas giradas; un grupo entre varias formas se mueve como bloque
+- **Más › Alineación**: elegir entre **Mantener espacios** y **Juntar** (alinear y apilar sin huecos)
+- **Más › Distribución**: elegir entre **Espacio igual** y **Centros iguales**
+
 ## 0.1.51 — 2026-11-25
 - **Agrupar estirable** (Inicio › Organizar › Más): al estirar el grupo cada pieza sigue su regla (Ancho fijo, Alto fijo, Mismo tamaño o Crecer en proporción), sin deformar círculos ni bordes
 - Panel del grupo en secciones: **Posición**, **Dimensiones** (alto, ancho y profundidad totales, siempre al día y editables en grupos estirables), **Rotación**, **Alinear elementos** y **Guardar componente**
