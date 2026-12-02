@@ -11,6 +11,10 @@ Video: enlace https público (Google Drive, Google Fotos, YouTube…); se abre e
 Para que un video se vea, compártelo con quienes usan la app.
 -->
 
+## 0.1.53 — 2026-12-02
+- Arreglado: el botón **PDF** vuelve a exportar
+- Exportar muestra solo el botón **PDF**; se quitan **PDF SVG** y **PDF Nativo**
+
 ## 0.1.52 — 2026-11-29
 - **Cuentas**: en Ayuda › **Completar registro** crea tu cuenta con el código que te da el administrador, o inicia sesión si ya la tienes. Lo que publiques en la nube queda a tu nombre en todos tus equipos
 - **Mi cuenta** (Ayuda): cambiar tu nombre o tu contraseña y cerrar sesión. Si olvidas la contraseña, pide un código al administrador
