@@ -11,6 +11,13 @@ Video: enlace https público (Google Drive, Google Fotos, YouTube…); se abre e
 Para que un video se vea, compártelo con quienes usan la app.
 -->
 
+## 0.1.54 — 2026-12-02
+- Para usar las **galerías en la nube** hay que **iniciar sesión** (Ayuda). Sin sesión, el panel de formas lo avisa; lo guardado en tu equipo no cambia
+- Tus galerías publicadas son tuyas en **todos tus equipos**, no solo en el que las publicó
+- **Gestionar Galerías › En la nube**: cambiar el modo o exportar las galerías publicadas que puedes gestionar y no están en este equipo. Los administradores pueden gestionar las de los demás
+- Al iniciar o cerrar sesión, las galerías en la nube se actualizan sin reiniciar
+- Si la nube no permite un cambio, la app lo avisa
+
 ## 0.1.53 — 2026-12-02
 - Arreglado: el botón **PDF** vuelve a exportar
 - Exportar muestra solo el botón **PDF**; se quitan **PDF SVG** y **PDF Nativo**
