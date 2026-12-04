@@ -11,6 +11,16 @@ Video: enlace https público (Google Drive, Google Fotos, YouTube…); se abre e
 Para que un video se vea, compártelo con quienes usan la app.
 -->
 
+## 0.1.55 — 2026-12-04
+- **Proyectos en la nube** (requiere iniciar sesión): Archivo › **Subir a la nube** guarda el proyecto para tu organización o solo para ti. Ctrl+S sigue guardando solo en tu equipo; cada subida es una versión nueva
+- **Abrir › En la nube**: abrir los proyectos de la organización, renombrarlos, hacerlos privados o compartidos, y moverlos a la **papelera** (se pueden recuperar). La lista se actualiza sola
+- **Versiones**: se guardan las últimas 20 de cada proyecto; puedes abrir una como copia o **restaurarla**
+- Si otra persona subió antes que tú, la app te deja subir aparte, reemplazar o cancelar; tus cambios nunca se pierden
+- **Galerías en la nube**: despublicar o eliminar pide confirmación y guarda antes un **respaldo** en Documentos › GART Draw › Respaldos
+- **Imprimir** (Archivo › Exportar o **Ctrl+P**): todas las hojas al diálogo de impresión, cada una con su papel y orientación
+- **Duplicar** numera las copias: "(copia)", "(copia 2)"…
+- Formularios: el **título de sección** ahora va en azul oscuro, negrita y subrayado
+
 ## 0.1.54 — 2026-12-02
 - Para usar las **galerías en la nube** hay que **iniciar sesión** (Ayuda). Sin sesión, el panel de formas lo avisa; lo guardado en tu equipo no cambia
 - Tus galerías publicadas son tuyas en **todos tus equipos**, no solo en el que las publicó
