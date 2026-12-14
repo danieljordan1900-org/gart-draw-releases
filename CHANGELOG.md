@@ -11,6 +11,16 @@ Video: enlace https público (Google Drive, Google Fotos, YouTube…); se abre e
 Para que un video se vea, compártelo con quienes usan la app.
 -->
 
+## 0.1.56 — 2026-12-13
+- Arreglado: **Ctrl+Z** dejaba de deshacer tras abrir un selector de color y cerrarlo sin elegir (al mover, colorear y mover solo se deshacía el color)
+- **Copiar formato**: brocha en Inicio › Portapapeles, como en Word (clic = una vez, doble clic = varias). También **Ctrl+Shift+C** / **Ctrl+Shift+V**
+- **Cambiar a RES** (Propiedades › Otros): reemplaza una o varias formas con medidas por un rectángulo RES del mismo tamaño, posición y giro
+- **H × W × P totales**: nuevo tab **Lista** con cada forma (o grupo), sus medidas y su distancia al contorno; primero y en naranja las que dejan **decimales** en el total. Clic en el nombre para seleccionarla
+- **Eliminar contorno y campos**: con un contorno H × W × P seleccionado, borra el contorno con sus campos de medida (las formas de dentro se quedan)
+- Con un **grupo** seleccionado, **Propiedades** cambia el color, el grosor y el tipo de línea de todas sus piezas. Arreglado: la siguiente forma ya no sale con el borde celeste del grupo
+- Regla: casilla **Alinear en centro** y tolerancia de medio mm en **Punto medio de**
+- La marca de los grupos mantiene su tamaño en pantalla al acercar
+
 ## 0.1.55 — 2026-12-04
 - **Proyectos en la nube** (requiere iniciar sesión): Archivo › **Subir a la nube** guarda el proyecto para tu organización o solo para ti. Ctrl+S sigue guardando solo en tu equipo; cada subida es una versión nueva
 - **Abrir › En la nube**: abrir los proyectos de la organización, renombrarlos, hacerlos privados o compartidos, y moverlos a la **papelera** (se pueden recuperar). La lista se actualiza sola
