@@ -11,6 +11,15 @@ Video: enlace https público (Google Drive, Google Fotos, YouTube…); se abre e
 Para que un video se vea, compártelo con quienes usan la app.
 -->
 
+## 0.1.57 — 2026-12-14
+- **Etiquetas**: la caja se ajusta sola al texto mientras lo escribes o cambias su letra. Si estiras el ancho a mano, queda fijo y el texto pasa a varias líneas
+- **Áreas de Texto**: el texto se parte en líneas al ancho de la caja y la caja crece hacia abajo para que quepa todo. En las de Markdown (resumen, listado, notas) el contenido ya no se corta
+- Arreglado: alinear una etiqueta a la izquierda o a la derecha dejaba un hueco delante del texto
+- **Copiar formato**: una forma sin relleno se pinta con un clic en su interior, sin tener que atinarle al borde
+- **H × W × P totales › Lista**: al pasar el ratón por una distancia, su hueco se marca en violeta en el lienzo
+- Arreglado: al seleccionar una forma desde la Lista no aparecían sus asas para cambiar el tamaño y girarla
+- El rectángulo **RES** ahora es blanco
+
 ## 0.1.56 — 2026-12-13
 - Arreglado: **Ctrl+Z** dejaba de deshacer tras abrir un selector de color y cerrarlo sin elegir (al mover, colorear y mover solo se deshacía el color)
 - **Copiar formato**: brocha en Inicio › Portapapeles, como en Word (clic = una vez, doble clic = varias). También **Ctrl+Shift+C** / **Ctrl+Shift+V**
