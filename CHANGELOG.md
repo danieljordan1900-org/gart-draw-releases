@@ -11,6 +11,13 @@ Video: enlace https público (Google Drive, Google Fotos, YouTube…); se abre e
 Para que un video se vea, compártelo con quienes usan la app.
 -->
 
+## 0.1.58 — 2026-12-17
+- **Varias ventanas**: Archivo › **Nueva ventana** abre otra ventana para trabajar en otro proyecto a la vez, como en Word. El título de cada ventana muestra su proyecto y un asterisco si tiene cambios sin guardar
+- Un proyecto solo se abre en una ventana: si ya está abierto en otra, la app muestra la ventana que lo tiene. En Abrir aparece como "Abierto en otra ventana" y no se puede eliminar
+- **Copiar y pegar entre ventanas**: las formas se adaptan a la escala del proyecto de destino
+- Al abrir GART Draw otra vez desde el icono ya no se inicia una segunda copia: se abre en una ventana nueva
+- Arreglado: importar un archivo .gartdraw reemplazaba el proyecto abierto sin avisar de los cambios sin guardar
+
 ## 0.1.57 — 2026-12-14
 - **Etiquetas**: la caja se ajusta sola al texto mientras lo escribes o cambias su letra. Si estiras el ancho a mano, queda fijo y el texto pasa a varias líneas
 - **Áreas de Texto**: el texto se parte en líneas al ancho de la caja y la caja crece hacia abajo para que quepa todo. En las de Markdown (resumen, listado, notas) el contenido ya no se corta
